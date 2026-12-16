@@ -1,7 +1,6 @@
 import { Navigate, Outlet, useLocation } from 'react-router'
-import Box from '@mui/joy/Box'
-import CircularProgress from '@mui/joy/CircularProgress'
-import { useAuth } from '../providers/AuthProvider.jsx'
+import { Box, CircularProgress } from '../components/atoms/index.jsx'
+import useAuth from '../hooks/useAuth.js'
 
 export default function RequireAuth() {
   const { user, loading } = useAuth()

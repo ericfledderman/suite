@@ -1,7 +1,4 @@
-import FormControl from '@mui/joy/FormControl'
-import FormHelperText from '@mui/joy/FormHelperText'
-import FormLabel from '@mui/joy/FormLabel'
-import Input from '@mui/joy/Input'
+import { FormControl, FormHelperText, FormLabel, Input } from './atoms/index.jsx'
 
 /**
  * @param {{

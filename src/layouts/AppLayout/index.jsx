@@ -1,5 +1,4 @@
-import Box from '@mui/joy/Box'
-import Sheet from '@mui/joy/Sheet'
+import { Box, Sheet } from '../../components/atoms/index.jsx'
 
 function Root({ navigationOpen = true, children, ...props }) {
   return (

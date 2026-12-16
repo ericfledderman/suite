@@ -1,7 +1,4 @@
-import Avatar from '@mui/joy/Avatar';
-import AvatarGroup from '@mui/joy/AvatarGroup';
-import Typography from '@mui/joy/Typography';
-import Table from '@mui/joy/Table';
+import { Avatar, AvatarGroup, Table, Typography } from '../../../components/atoms/index.jsx'
 
 import FolderRoundedIcon from '@mui/icons-material/FolderRounded';
 import ArrowDropDownRoundedIcon from '@mui/icons-material/ArrowDropDownRounded';

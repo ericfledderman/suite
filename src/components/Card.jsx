@@ -1,4 +1,4 @@
-import JoyCard from '@mui/joy/Card'
+import { Card as JoyCard } from './atoms/index.jsx'
 
 function Card({ children, variant = 'outlined', sx, ...props }) {
   return (

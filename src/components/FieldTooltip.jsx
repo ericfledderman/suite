@@ -1,4 +1,4 @@
-import Tooltip from '@mui/joy/Tooltip'
+import { Tooltip } from './atoms/index.jsx'
 
 function FieldTooltip({ description, children }) {
   if (!description) return children

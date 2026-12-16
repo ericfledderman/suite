@@ -1,6 +1,4 @@
-import Box from '@mui/joy/Box'
-import Stack from '@mui/joy/Stack'
-import Typography from '@mui/joy/Typography'
+import { Box, Stack, Typography } from './atoms/index.jsx'
 import { formatDuration } from './formatDuration.js'
 
 function TimeSummary({ metrics, value, values }) {

@@ -1,7 +1,4 @@
-import FormControl from '@mui/joy/FormControl'
-import FormLabel from '@mui/joy/FormLabel'
-import Option from '@mui/joy/Option'
-import Select from '@mui/joy/Select'
+import { FormControl, FormLabel, Option, Select } from './atoms/index.jsx'
 import ColorDot from './ColorDot.jsx'
 
 function SelectField({

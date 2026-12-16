@@ -1,7 +1,7 @@
-import { createContext, useContext, useEffect, useState } from 'react'
+import { createContext, useEffect, useState } from 'react'
 import { getSupabase } from '../lib/supabase.js'
 
-const AuthContext = createContext(null)
+export const AuthContext = createContext(null)
 
 export function AuthProvider({ children }) {
   const [clientState] = useState(() => {
@@ -34,10 +34,4 @@ export function AuthProvider({ children }) {
     loading,
     signOut: () => clientState.client?.auth.signOut(),
   }}>{children}</AuthContext.Provider>
-}
-
-export function useAuth() {
-  const value = useContext(AuthContext)
-  if (!value) throw new Error('useAuth must be used inside AuthProvider.')
-  return value
 }

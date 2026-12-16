@@ -1,4 +1,4 @@
-import Stack from '@mui/joy/Stack'
+import { Stack } from './atoms/index.jsx'
 import ReadOnlyValue from './ReadOnlyValue.jsx'
 
 function ReadOnlyFields({ properties, value }) {

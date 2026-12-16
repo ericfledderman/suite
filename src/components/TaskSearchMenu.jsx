@@ -1,12 +1,4 @@
-import Box from '@mui/joy/Box'
-import Button from '@mui/joy/Button'
-import Checkbox from '@mui/joy/Checkbox'
-import Dropdown from '@mui/joy/Dropdown'
-import Menu from '@mui/joy/Menu'
-import MenuButton from '@mui/joy/MenuButton'
-import MenuItem from '@mui/joy/MenuItem'
-import Stack from '@mui/joy/Stack'
-import Typography from '@mui/joy/Typography'
+import { Box, Button, Checkbox, Dropdown, Menu, MenuButton, MenuItem, Stack, Typography } from './atoms/index.jsx'
 import ColorDot from './ColorDot.jsx'
 import { taskSortFields } from './taskViewModel.js'
 

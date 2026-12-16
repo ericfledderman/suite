@@ -1,5 +1,4 @@
-import Stack from '@mui/joy/Stack'
-import Typography from '@mui/joy/Typography'
+import { Stack, Typography } from './atoms/index.jsx'
 
 function ReadOnlyValue({ label, value, format }) {
   let display = value == null || value === ''

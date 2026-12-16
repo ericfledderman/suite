@@ -1,7 +1,7 @@
 import Button from './Button.jsx'
 import Card from './Card.jsx'
 import ColorDot from './ColorDot.jsx'
-import Stack from '@mui/joy/Stack'
+import { Stack } from './atoms/index.jsx'
 
 function StatusField({ options = [], value, onChange }) {
   if (!options.length) return null

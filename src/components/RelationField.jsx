@@ -1,10 +1,5 @@
 import { useMemo, useState } from 'react'
-import Autocomplete from '@mui/joy/Autocomplete'
-import Chip from '@mui/joy/Chip'
-import FormControl from '@mui/joy/FormControl'
-import FormLabel from '@mui/joy/FormLabel'
-import IconButton from '@mui/joy/IconButton'
-import Typography from '@mui/joy/Typography'
+import { Autocomplete, Chip, FormControl, FormLabel, IconButton, Typography } from './atoms/index.jsx'
 
 function normalizeOption(option) {
   if (typeof option === 'string') return { value: option, label: option }

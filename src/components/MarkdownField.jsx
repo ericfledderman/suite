@@ -1,5 +1,4 @@
-import FormControl from '@mui/joy/FormControl'
-import Textarea from '@mui/joy/Textarea'
+import { FormControl, Textarea } from './atoms/index.jsx'
 
 function MarkdownField({ label, value, onChange, required, placeholder }) {
   return (

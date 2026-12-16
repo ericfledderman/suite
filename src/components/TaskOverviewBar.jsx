@@ -1,7 +1,4 @@
-import Box from '@mui/joy/Box'
-import Button from '@mui/joy/Button'
-import Stack from '@mui/joy/Stack'
-import Typography from '@mui/joy/Typography'
+import { Box, Button, Stack, Typography } from './atoms/index.jsx'
 import Card from './Card.jsx'
 import ColorDot from './ColorDot.jsx'
 import { formatDuration } from './formatDuration.js'

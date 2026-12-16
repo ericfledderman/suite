@@ -1,36 +1,10 @@
-import { useEffect, useState } from 'react'
 import { Outlet } from 'react-router'
-import Box from '@mui/joy/Box'
-import CssBaseline from '@mui/joy/CssBaseline'
-import GlobalStyles from '@mui/joy/GlobalStyles'
-import IconButton from '@mui/joy/IconButton'
-import Stack from '@mui/joy/Stack'
-import Typography from '@mui/joy/Typography'
-import { useColorScheme } from '@mui/joy/styles'
-import DarkModeRoundedIcon from '@mui/icons-material/DarkModeRounded'
-import LightModeRoundedIcon from '@mui/icons-material/LightModeRounded'
+import { Box, GlobalStyles, IconButton, Stack, Typography } from '../../components/atoms/index.jsx'
+import ColorSchemeToggle from '../../components/ColorSchemeToggle.jsx'
 import SuiteMark from '@mui/icons-material/WidgetsRounded'
-
-function ColorSchemeToggle() {
-  const { mode, colorScheme, setMode } = useColorScheme()
-  const [mounted, setMounted] = useState(false)
-  useEffect(() => setMounted(true), [])
-  const activeMode = mode === 'system' ? colorScheme : mode
-
-  return <IconButton
-    aria-label="Toggle color scheme"
-    size="sm"
-    variant="outlined"
-    disabled={!mounted}
-    onClick={() => setMode(activeMode === 'light' ? 'dark' : 'light')}
-  >
-    {activeMode === 'light' ? <DarkModeRoundedIcon /> : <LightModeRoundedIcon />}
-  </IconButton>
-}
 
 export default function AuthLayout() {
   return <>
-    <CssBaseline />
     <GlobalStyles styles={{ ':root': { '--Transition-duration': '0.4s' } }} />
     <Box sx={{ minHeight: '100dvh', display: 'flex', position: 'relative', overflow: 'hidden', bgcolor: 'background.body' }}>
       <Box sx={(theme) => ({

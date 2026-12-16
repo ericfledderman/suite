@@ -1,23 +1,21 @@
 import * as React from 'react';
-import JoyMenu, { MenuActions } from '@mui/joy/Menu';
-import MenuItem from '@mui/joy/MenuItem';
+import { Menu as JoyMenu, MenuItem } from '../../components/atoms/index.jsx'
 import { ListActionTypes } from '@mui/base/useList';
 
 export default function Menu (props) {
   const { control, menus, id } = props;
-  const [buttonElement, setButtonElement] = React.useState<HTMLButtonElement | null>(
-    null,
-  );
+  const [buttonElement, setButtonElement] = React.useState(null);
   const [isOpen, setOpen] = React.useState(false);
-  const buttonRef = React.useRef<HTMLButtonElement>(null);
-  const menuActions = React.useRef<MenuActions>(null);
+  const buttonRef = React.useRef(null);
+  const menuActions = React.useRef(null);
   const preventReopen = React.useRef(false);
 
-  const updateAnchor = React.useCallback((node: HTMLButtonElement | null) => {
+  const updateAnchor = React.useCallback((node) => {
     setButtonElement(node);
+    buttonRef.current = node;
   }, []);
 
-  const handleButtonClick = (event: React.MouseEvent<HTMLButtonElement>) => {
+  const handleButtonClick = (event) => {
     if (preventReopen.current) {
       event.preventDefault();
       preventReopen.current = false;
@@ -27,7 +25,7 @@ export default function Menu (props) {
     setOpen((open) => !open);
   };
 
-  const handleButtonKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
+  const handleButtonKeyDown = (event) => {
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
       event.preventDefault();
       setOpen(true);
@@ -43,7 +41,7 @@ export default function Menu (props) {
 
   const close = () => {
     setOpen(false);
-    buttonRef.current!.focus();
+    buttonRef.current?.focus();
   };
 
   return (

@@ -1,8 +1,5 @@
 import { useEffect, useState } from 'react'
-import Tab from '@mui/joy/Tab'
-import TabList from '@mui/joy/TabList'
-import TabPanel from '@mui/joy/TabPanel'
-import Tabs from '@mui/joy/Tabs'
+import { Tab, TabList, TabPanel, Tabs } from './atoms/index.jsx'
 
 function TabView({ tabs }) {
   const [activeTab, setActiveTab] = useState(tabs[0]?.value ?? false)

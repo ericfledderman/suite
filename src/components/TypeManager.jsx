@@ -1,17 +1,5 @@
 import { useMemo, useState } from 'react'
-import Button from '@mui/joy/Button'
-import Checkbox from '@mui/joy/Checkbox'
-import Input from '@mui/joy/Input'
-import Modal from '@mui/joy/Modal'
-import ModalDialog from '@mui/joy/ModalDialog'
-import Option from '@mui/joy/Option'
-import Select from '@mui/joy/Select'
-import Stack from '@mui/joy/Stack'
-import Tab from '@mui/joy/Tab'
-import TabList from '@mui/joy/TabList'
-import TabPanel from '@mui/joy/TabPanel'
-import Tabs from '@mui/joy/Tabs'
-import Typography from '@mui/joy/Typography'
+import { Button, Checkbox, Input, Modal, ModalDialog, Option, Select, Stack, Tab, TabList, TabPanel, Tabs, Typography } from './atoms/index.jsx'
 import ColorDot from './ColorDot.jsx'
 
 const bases = [

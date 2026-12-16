@@ -1,8 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import FormControl from '@mui/joy/FormControl'
-import FormHelperText from '@mui/joy/FormHelperText'
-import FormLabel from '@mui/joy/FormLabel'
-import Input from '@mui/joy/Input'
+import { FormControl, FormHelperText, FormLabel, Input } from './atoms/index.jsx'
 import { formatDuration } from './formatDuration.js'
 
 function DurationField({ label, value, onChange, required, min, variant, helperText = null }) {

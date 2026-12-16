@@ -1,6 +1,4 @@
-import Table from '@mui/joy/Table'
-import Chip from '@mui/joy/Chip'
-import Stack from '@mui/joy/Stack'
+import { Chip, Stack, Table } from './atoms/index.jsx'
 import Button from './Button.jsx'
 import ColorDot from './ColorDot.jsx'
 import { getFieldDefinition } from '../schema/types.js'
