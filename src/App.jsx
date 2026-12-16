@@ -6,7 +6,7 @@ import { AuthProvider } from './providers/AuthProvider.jsx'
 export default function App() {
   return (
     <StyledEngineProvider injectFirst>
-      <CssVarsProvider defaultMode="dark">
+      <CssVarsProvider defaultMode="system" modeStorageKey="suite-color-scheme">
         <CssBaseline />
         <AuthProvider>
           <Router />

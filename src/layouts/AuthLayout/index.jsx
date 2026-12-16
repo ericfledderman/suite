@@ -12,18 +12,19 @@ import LightModeRoundedIcon from '@mui/icons-material/LightModeRounded'
 import SuiteMark from '@mui/icons-material/WidgetsRounded'
 
 function ColorSchemeToggle() {
-  const { mode, setMode } = useColorScheme()
+  const { mode, colorScheme, setMode } = useColorScheme()
   const [mounted, setMounted] = useState(false)
   useEffect(() => setMounted(true), [])
+  const activeMode = mode === 'system' ? colorScheme : mode
 
   return <IconButton
     aria-label="Toggle color scheme"
     size="sm"
     variant="outlined"
     disabled={!mounted}
-    onClick={() => setMode(mode === 'light' ? 'dark' : 'light')}
+    onClick={() => setMode(activeMode === 'light' ? 'dark' : 'light')}
   >
-    {mode === 'light' ? <DarkModeRoundedIcon /> : <LightModeRoundedIcon />}
+    {activeMode === 'light' ? <DarkModeRoundedIcon /> : <LightModeRoundedIcon />}
   </IconButton>
 }
 

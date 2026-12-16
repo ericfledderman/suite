@@ -8,6 +8,6 @@ export default function RequireAuth() {
   const location = useLocation()
 
   if (loading) return <Box sx={{ minHeight: '50vh', display: 'grid', placeItems: 'center' }}><CircularProgress /></Box>
-  if (!user) return <Navigate to="/auth/sign-in" replace state={{ from: location }} />
+  if (!user) return <Navigate to="/auth/login" replace state={{ from: location }} />
   return <Outlet />
 }
