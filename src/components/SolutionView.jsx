@@ -19,13 +19,14 @@ import MenuRoundedIcon from '@mui/icons-material/MenuRounded'
 import { objectSchemas } from '../schema/objects/registry.js'
 import useSolutionData from '../hooks/useSolutionData.js'
 import { getFieldDefinition } from '../schema/types.js'
+import { useAuth } from '../providers/AuthProvider.jsx'
 
 const getId = (value) => value?.id ?? value
-const getName = (record, definition) => record?.summary ?? record?.title ?? record?.name ?? `New ${definition.title}`
 
 export default function SolutionView({ solution }) {
   const definitions = useMemo(() => ({ ...objectSchemas, ...solution.objects }), [solution])
   const data = useSolutionData(solution, definitions)
+  const { user, signOut } = useAuth()
   const firstObject = solution.defaultObject ?? solution.contentAreas?.[0]?.object ?? Object.keys(solution.objects)[0]
   const [kind, setKind] = useState(firstObject)
   const [view, setView] = useState('table')
@@ -117,6 +118,12 @@ export default function SolutionView({ solution }) {
         <Stack direction="row" alignItems="center" spacing={0.5} sx={{ ml: 'auto' }}>
           {view === 'form' ? <IconButton size="sm" variant={sidebarOpen ? 'soft' : 'outlined'} aria-label={sidebarOpen ? 'Hide item sidebar' : 'Show item sidebar'} onClick={() => setSidebarOpen((open) => !open)}>▥</IconButton> : null}
           <Button size="sm" startDecorator={<span aria-hidden="true">＋</span>} onClick={beginNew}>New</Button>
+          <Dropdown>
+            <MenuButton size="sm" variant="plain">{user?.email ?? 'Account'}</MenuButton>
+            <Menu placement="bottom-end">
+              <MenuItem onClick={() => signOut()}>Sign Out</MenuItem>
+            </Menu>
+          </Dropdown>
         </Stack>
       </AppLayout.Header>
       <AppLayout.SideNav navigationOpen={navigationOpen}>
